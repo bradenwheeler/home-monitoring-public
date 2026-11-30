@@ -3,20 +3,20 @@
   "device_gid": 466964,
   "timezone": "America/Los_Angeles",
   "interval_minutes": 5,
-  "measurement_start": "2026-11-30T14:11:00-08:00",
-  "measurement_end": "2026-11-30T14:16:00-08:00",
-  "published_at": "2026-11-30T14:17:09.616327-08:00",
+  "measurement_start": "2026-11-30T14:16:00-08:00",
+  "measurement_end": "2026-11-30T14:21:00-08:00",
+  "published_at": "2026-11-30T14:22:10.068250-08:00",
   "unit": "W",
   "channels": {
     "97": {
       "name": "AC",
-      "watts": 32.54,
-      "interval_kwh": 0.002712
+      "watts": 32.41,
+      "interval_kwh": 0.002701
     },
     "98": {
       "name": "solar",
-      "watts": -326.56,
-      "interval_kwh": -0.027214
+      "watts": -257.79,
+      "interval_kwh": -0.021482
     },
     "99": {
       "name": "EV",
@@ -25,21 +25,21 @@
     },
     "100": {
       "name": "Zone A",
-      "watts": 438.99,
-      "interval_kwh": 0.036583
+      "watts": 423.94,
+      "interval_kwh": 0.035328
     },
     "101": {
       "name": "Zone B",
-      "watts": 894.17,
-      "interval_kwh": 0.074514
+      "watts": 889.27,
+      "interval_kwh": 0.074106
     }
   },
   "grid": {
     "interval_minutes": 1,
-    "measured_at": "2026-11-30T14:17:08.608709-08:00",
-    "net_grid_watts": 1046.99,
-    "solar_generation_watts": 306.32,
-    "home_consumption_watts": 1353.31,
+    "measured_at": "2026-11-30T14:22:09.203416-08:00",
+    "net_grid_watts": 1146.62,
+    "solar_generation_watts": 207.93,
+    "home_consumption_watts": 1354.55,
     "status": "importing"
   },
   "last_24h": {
